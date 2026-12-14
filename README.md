@@ -1,13 +1,16 @@
 ### Hi, I'm Murugavelan T.A 👋
 **AI Engineer & Software Developer | Building Agentic Workflows & Scalable Backends**
 
-I am a Computer Science Engineering undergraduate at **VIT Chennai** focused on designing end-to-end AI agents, retrieval-augmented generation (RAG) pipelines, and robust backend architectures. I enjoy bridging the gap between large language models and reliable production software.
+I am a Computer Science Engineering undergraduate at **VIT Chennai** focused on designing end-to-end AI agents, retrieval-augmented generation (RAG) pipelines, and reliable software systems. I enjoy bridging the gap between large language models and practical, deployed applications.
 
 ---
 
-### 🚀 Currently Building
-* **Autonomous Study & Campus Workflow Agent:** A stateful, multi-step AI agent built with **LangGraph**, **FastAPI**, **PostgreSQL (`pgvector`)**, and **React** to automate academic task management, scheduling, and semantic knowledge retrieval.
-* **AI Research & Explainer Workflows:** Exploring automated research synthesis and visual explainer pipelines to turn dense technical concepts into clear, structured outputs.
+### 🚀 Featured Projects
+* **Explainable Agent:** An interactive AI agent application focused on transparent, step-by-step reasoning and explainable outputs.
+  * 🔗 [Live Demo](https://explainable-agent-gjkunqht5xhxa7wrnsjnsh.streamlit.app/)
+* **TransitMind AI:** An intelligent transit and mobility assistant designed to streamline route insights and smart travel workflows.
+  * 🔗 [Live Demo](https://transitmind-ai-muruga.netlify.app/)
+* **Health OS:** An AI-powered personal health operating system built to organize, track, and generate actionable wellness insights.
 
 ---
 
@@ -24,7 +27,7 @@ I am a Computer Science Engineering undergraduate at **VIT Chennai** focused on 
 ---
 
 ### 📈 Engineering Focus
-* Architecting stateful AI agents with predictable, evaluated outputs.
+* Architecting stateful AI agents with predictable, explainable outputs.
 * Strengthening core **Data Structures & Algorithms (DSA)** and problem-solving through daily practice.
 * Building clean, well-documented backend services and reliable database workflows.
 
