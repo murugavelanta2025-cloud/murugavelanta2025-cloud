@@ -17,8 +17,8 @@ I am a Computer Science Engineering undergraduate at **VIT Chennai** focused on 
 ### 🛠️ Tech Stack
 
 **AI & Agentic Systems**
-* **Orchestration & LLMs:** Python, LangGraph, Prompt Engineering, Structured Outputs, Tool Calling
-* **Retrieval & Memory:** RAG Pipelines, `pgvector`, Semantic & Hybrid Search, Embeddings
+* **Orchestration & LLMs:** Python, Prompt Engineering, Structured Outputs, Tool Calling
+* **Retrieval & Memory:** RAG Pipelines, `pgvector`
 
 **Backend & Core Engineering**
 * **Languages & Databases:** Python, Java, C++, SQL, PostgreSQL
